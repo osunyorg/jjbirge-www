@@ -5,6 +5,7 @@ params:
     position: hero
   search:
     active: true
+    max_results: 100
   logo:
     header: '/assets/images/logo.gif'
     footer: '/assets/images/logo.gif'
